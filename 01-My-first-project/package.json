@@ -1,0 +1,16 @@
+{
+  "name": "initial-project",
+  "version": "0.0.1",
+  "description": "",
+  "keywords": ["Palavras-chave para pesquisar projeto(localizar)",
+    "Minha primeira api",
+    "Curso de Node.js"],
+  "license": "ISC",
+  "author": "Thiago Silva De Oliveira",
+  "type": "commonjs",
+  "main": "\t",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "assistant": "echo What do you want me to do, sir? && exit 1"
+  }
+}
