@@ -1,0 +1,15 @@
+{
+  "name": "02-projeto-mario-kart",
+  "version": "1.0.0",
+  "description": "<h1>Desafio de projeto do Thiagão: Mario Kart.JS</h1>",
+  "license": "ISC",
+  "author": "Thiago Oliveira",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
